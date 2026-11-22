@@ -1,12 +1,200 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-22",
+  "updatedAt": "2026-11-23",
   "featuredIds": [
-    "2026-11-22-oseon-week-ahead-schedule-1123",
-    "2026-11-22-google-tpu-2027-mediatek-broadcom",
-    "2026-11-22-bitcoin-below-56k-liquidation-2-35b"
+    "2026-11-22-ai-server-price-hike-45pct-memory-cost",
+    "2026-11-22-china-market-stabilization-3-measures",
+    "2026-11-22-bofa-hartnett-flow-show-risk-off"
   ],
   "items": [
+    {
+      "id": "2026-11-22-ai-server-price-hike-45pct-memory-cost",
+      "publishedAt": "2026-11-22",
+      "category": "AI 인프라",
+      "title": "AI 서버 가격 최대 45% 인상…델·HPE·레노버·슈퍼마이크로, 납품 직전 계약가보다 25~45% 더 요구",
+      "summary": "급등일보(FastStockNewsUSA)가 전한 보도에 따르면 델·HPE·레노버·슈퍼마이크로 등 서버 제조사들이 데이터센터 고객사와 맺은 AI 컴퓨팅 서버 공급계약에서, 실제 납품 준비가 완료된 시점에 당초 합의했던 금액보다 훨씬 높은 가격을 요구하고 있다.\n\n사안에 정통한 관계자는 \"서버 업체들이 계약에 적은 금액보다 25%, 30%, 심지어 45% 정도로 가격을 인상하고 있다\"며 \"수개월 전에 합의된 가격과 상당한 차이가 있어 당혹스럽다\"고 말했다.\n\n가격 전가의 배경은 공급계약과 실제 납품 사이에 급격히 오른 메모리 비용이다. 일부 CPU 서버는 메모리 비용 때문에 가격이 3배 이상 올랐다고 전해졌다. 메모리 가격 급등이 완제품 서버 가격으로 전이되며 데이터센터 고객의 설비투자 단가를 끌어올리는 국면이다.",
+      "highlights": [
+        "델·HPE·레노버·슈퍼마이크로 등, 납품 직전 계약가 대비 25~45% 인상 요구",
+        "관계자 \"계약서 금액보다 25%, 30%, 심지어 45% 인상…수개월 전 합의가와 차이 커 당혹\"",
+        "원인은 계약~납품 사이 급등한 메모리 비용…일부 CPU 서버는 가격이 3배 이상 상승",
+        "AI 서버 계약가가 고정돼 있지 않아 데이터센터 설비투자 예산에 직접 영향"
+      ],
+      "relatedStocks": [
+        "DELL",
+        "HPE",
+        "SMCI",
+        "LNVGY",
+        "MU",
+        "NVDA",
+        "SNDK"
+      ],
+      "watchPoints": [
+        "하이퍼스케일러가 인상분을 수용하는지, 발주 축소·납기 연기로 번지는지",
+        "델·HPE·슈퍼마이크로의 서버 마진과 4분기 가이던스에 인상분이 어떻게 반영되는지",
+        "메모리 3사(삼성전자·SK하이닉스·마이크론)의 서버용 고정가 협상력이 더 강해지는지",
+        "서버 단가 상승이 2027년 AI 캐펙스 전망 하향으로 이어지는지"
+      ],
+      "sourceUrl": "https://t.me/FastStockNewsUSA/24680",
+      "originalText": "[급등일보(FastStockNewsUSA) 텔레그램 2026-11-22 21:10 KST]  https://t.me/FastStockNewsUSA/24680\n\nAI 서버 가격 최대 45% 인상\n\n- 델 · HPE · 레노버 · 슈퍼마이크로 등 서버 제조사들은 데이터센터 고객사에 판매하는 AI 컴퓨팅 서버 공급계약을 맺고 실제 납품 준비가 완료됐을 때 당초 합의했던 금액보다 훨씬 높은 가격을 요구하고 있는 것으로 전해져\n\n- 사안에 정통한 관계자는 \"서버 업체들이 계약에 적은 금액보다 25%, 30%, 심지어 45% 정도로 가격을 인상하고 있다\"며 \"수개월 전에 합의된 가격과 상당한 차이가 있어 당혹스럽다\"고 말했음\n\n- 이 같은 가격 전가는 공급계약과 납품 사이 급격히 오른 메모리 비용의 영향 때문. CPU 서버 일부는 메모리 비용으로 인해 가격이 3배 이상 올랐다고 함"
+    },
+    {
+      "id": "2026-11-22-china-market-stabilization-3-measures",
+      "publishedAt": "2026-11-22",
+      "category": "글로벌 증시",
+      "title": "중국, 증시 안정 3대 조치…융자증거금 100%→80%(11/30 시행)·창업판 시장조성자·거래수수료 인하",
+      "summary": "급등일보(FastStockNewsUSA)가 전한 윈드(Wind) 보도에 따르면 중국 금융당국이 11월 22일 증시 안정과 투자심리 회복을 위한 3대 조치를 발표했다.\n\n첫째, 융자증거금 비율을 100%에서 80%로 낮춘다(11월 30일 시행). 약 4,000억 위안의 추가 자금 유입 효과가 기대된다. 둘째, 창업판(ChiNext)에 시장조성자 제도를 도입해 유동성을 확대하고 호가 차이를 줄이며 시장 변동성을 완화한다. 셋째, 거래 수수료를 인하한다. 상하이·선전거래소의 2026년 감면 규모는 각각 24억 위안, 22억 위안을 넘을 것으로 전망되며 기존 감면 조치도 2028년까지 연장한다.\n\n정리하면 레버리지 확대와 거래비용 절감으로 증시 유동성을 개선해 시장을 안정시키겠다는 대응이다. 같은 주말 대만증권거래소도 증권사 10곳과 긴급 회의를 열어 증거금 유지 비율을 현행 130%에서 120%로 낮추는 방안을 논의했으나 최종 결정은 내리지 않았고, 변경에는 대만 금융감독당국 승인이 필요하다.",
+      "highlights": [
+        "중국, 융자증거금 비율 100%→80% 인하(11/30 시행)…약 4,000억 위안 추가 유입 기대",
+        "창업판 시장조성자 제도 도입…유동성 확대·호가 차이 축소·변동성 완화 추진",
+        "상하이·선전거래소 2026년 거래수수료 감면 각각 24억·22억 위안 초과 전망, 기존 감면은 2028년까지 연장",
+        "대만도 증거금 유지 비율 130%→120% 인하를 검토(긴급 회의, 최종 결정 없음·감독당국 승인 필요)"
+      ],
+      "relatedStocks": [
+        "FXI",
+        "MCHI",
+        "KWEB",
+        "ASHR",
+        "EWT",
+        "000001.SS",
+        "KOSPI"
+      ],
+      "watchPoints": [
+        "11월 30일 시행 후 실제 신용융자 잔고·거래대금이 늘어나는지",
+        "A주·홍콩 증시가 정책 발표를 소화하며 반등하는지, 글로벌 위험회피에 다시 밀리는지",
+        "대만이 증거금 인하를 실제 시행하는지, 아시아 각국의 증시 안정 조치가 이어지는지",
+        "중국 경기부양(재정·소비) 후속 조치와 위안화 흐름"
+      ],
+      "sourceUrl": "https://t.me/FastStockNewsUSA/24679",
+      "originalText": "[급등일보(FastStockNewsUSA) 텔레그램 2026-11-22 21:07 KST]  https://t.me/FastStockNewsUSA/24679\n\n중국도 증시 안정화 대책 발표 \n\n[중국 증시 안정화 3대 조치 발표 | 11/22]\n\n중국 금융당국, 증시 안정 및 투자심리 회복을 위한 3대 조치 발표.\n\n1️⃣ 융자증거금 비율 인하: 100% → 80%(11/30 시행). 약 4,000억 위안의 추가 자금 유입 효과 기대.\n\n2️⃣ 창업판 시장조성자 제도 도입: 유동성 확대, 호가 차이 축소 및 시장 변동성 완화 추진.\n\n3️⃣ 거래 수수료 인하: 상하이·선전거래소 2026년 감면 규모 각각 24억 위안, 22억 위안 초과 전망. 기존 감면 조치도 2028년까지 연장.\n\n→ 레버리지 확대와 거래비용 절감을 통한 증시 유동성 개선 및 시장 안정화 추진\n\n출처: https://t.wind.com.cn/mobwftweb/M/news.html?show=wft&shareCode=0421669a3b3d18f3150efdc27af19813&newsopenstyle=wind&lan=cn&device=ios&fontsize=max&related=true&version=26.10.2&code=F7C8851DA281&skin=#/E8A52698C75BA498AFC66336D47CF0C1\n\n---\n\n[급등일보(FastStockNewsUSA) 텔레그램 2026-11-23 06:30 KST · 대만 증거금 인하 검토]  https://t.me/FastStockNewsUSA/24698\n\n대만, 증시 안정 위해 증거금 유지 비율 120%로 인하 검토\n\n대만 정부가 증시 매도세 확산을 막기 위해 증거금 유지 비율을 인하하는 방안을 검토하고 있다.\n\n대만증권거래소는 지난 일요일 10개 증권사와 긴급 회의를 열어 증거금 유지 비율을 현재 130%에서 120%로 낮추는 방안을 논의했다.\n\n회의에서는 여러 시나리오와 운영상의 문제점을 논의했지만, 최종 결정은 내려지지 않았다. 어떠한 변경 사항이라도 대만 금융감독당국의 승인을 받아야 한다."
+    },
+    {
+      "id": "2026-11-22-korea-memory-exports-record-nov-1-20",
+      "publishedAt": "2026-11-22",
+      "category": "반도체",
+      "title": "한국 메모리 칩 수출, 11월 1~20일 전 품목 사상 최대…DRAM 144억 달러(+551%), 가격은 350% 급등",
+      "summary": "급등일보(FastStockNewsUSA)가 전한 관세청 수치 기반 TRASS 데이터에 따르면, 한국의 메모리 칩 수출이 11월 1~20일 모든 카테고리에서 최대치를 기록했다.\n\n모듈을 제외한 DRAM 출하는 144억 2,000만 달러로 전년 동기 대비 551% 증가했고 10월 초 대비 32% 늘었다. 모듈을 포함하면 DRAM은 233억 8,000만 달러다. HBM 기반 MCP는 78억 8,000만 달러, SSD 34억 3,000만 달러, NAND 19억 4,000만 달러로 집계됐다.\n\n가격도 함께 급등했다. 모듈을 포함한 DRAM 가격은 전년 동기 대비 350%, 전월 대비 22% 올랐다. SK하이닉스·삼성전자·마이크론·샌디스크 투자자들이 주목하는 흐름이라고 채널은 전했다.",
+      "highlights": [
+        "11월 1~20일 한국 메모리 수출, 모든 카테고리에서 사상 최대(TRASS·관세청 기준)",
+        "DRAM(모듈 제외) 144억 2,000만 달러, 전년 동기 대비 +551%·10월 초 대비 +32%",
+        "모듈 포함 DRAM 233억 8,000만 달러, HBM 기반 MCP 78억 8,000만 달러, SSD 34억 3,000만 달러, NAND 19억 4,000만 달러",
+        "모듈 포함 DRAM 가격 전년 동기 대비 +350%, 전월 대비 +22%"
+      ],
+      "relatedStocks": [
+        "000660.KS",
+        "005930.KS",
+        "MU",
+        "SNDK",
+        "NVDA",
+        "SMH",
+        "EWY"
+      ],
+      "watchPoints": [
+        "11월 말 확정 수출입 동향(12월 1일 발표)에서도 최대치 흐름이 이어지는지",
+        "메모리 가격 급등이 서버·PC·소비자 제품 단가로 전이되며 수요를 훼손하는지",
+        "HBM·서버용 D램 고정가 협상에서 4분기·2027년 계약가가 더 올라가는지",
+        "AI 캐펙스 조정 우려가 실제 메모리 주문 축소로 나타나는지 여부"
+      ],
+      "sourceUrl": "https://t.me/FastStockNewsUSA/24664",
+      "originalText": "[급등일보(FastStockNewsUSA) 텔레그램 2026-11-22 12:37 KST]  https://t.me/FastStockNewsUSA/24664\n\n한국의 메모리 칩 수출이 11월 첫 20일 동안 모든 카테고리에서 기록을 세웠다고, 관세청 수치를 기반으로 한 TRASS 데이터에 따르면 그렇습니다.\n\n모듈을 제외한 DRAM 출하량은 144억 2천만 달러에 달해, 전년 동기 대비 551% 증가하고 10월 초 대비 32% 상승했습니다. 모듈을 포함하면 DRAM은 233억 8천만 달러로 올랐습니다.\n\nHBM 기반 MCP는 78억 8천만 달러, SSD는 34억 3천만 달러, NAND는 19억 4천만 달러를 기록했습니다. 가격도 급등했습니다: 모듈을 포함한 DRAM은 전년 동기 대비 350%, 전월 대비 22% 상승했으며, 이는 SK하이닉스, 삼성, 마이크론, 샌디스크 투자자들이 주목하는 추세입니다."
+    },
+    {
+      "id": "2026-11-22-goldman-apollo-spacex-32b-gpu-bond",
+      "publishedAt": "2026-11-22",
+      "category": "AI 인프라",
+      "title": "골드만·아폴로, 스페이스X 320억 달러 채권 가격 결정…회사채+ABS 결합해 머스크의 GPU 구매 자금 조달",
+      "summary": "급등일보(FastStockNewsUSA)가 전한 월스트리트견문(华尔街见闻) 보도에 따르면, 골드만삭스가 아폴로 글로벌 매니지먼트와 손잡고 일론 머스크가 이끄는 스페이스X의 약 320억 달러 규모 채권 발행을 지원해 가격을 결정했다.\n\n이 채권은 회사채와 자산유동화증권(ABS)의 성격을 함께 갖도록 설계됐다. 골드만삭스가 1년 넘게 준비한 결과물로, 기업의 재무 부담을 키우지 않으면서 고가의 AI 칩 비용을 조달할 수 있는 방안을 마련하려는 시도다.\n\nAI 인프라 투자에서 빅테크·하이퍼스케일러의 직접 차입이 아니라 사모신용·ABS 구조를 활용하는 조달 방식이 확장되는 사례로 읽힌다. 다만 채권의 담보·상환 재원과 투자자 구성, 최종 조달 금리는 이 보도에 제시되지 않았다.",
+      "highlights": [
+        "골드만삭스·아폴로, 스페이스X 약 320억 달러 규모 채권 발행 지원·가격 결정",
+        "회사채와 ABS 성격을 결합한 구조…골드만이 1년 넘게 준비",
+        "목적은 대차대조표 부담을 키우지 않고 고가의 AI 칩(GPU) 비용을 조달하는 것",
+        "담보·상환 재원·조달 금리는 보도에 미제시"
+      ],
+      "relatedStocks": [
+        "SPCX",
+        "TSLA",
+        "NVDA",
+        "GS",
+        "APO"
+      ],
+      "watchPoints": [
+        "이 구조가 다른 AI 인프라 기업의 조달 수단으로 확산하는지",
+        "AI 관련 ABS·사모신용 발행이 늘며 크레딧 스프레드에 부담을 주는지",
+        "GPU 구매 자금 조달의 실제 집행 규모와 스페이스X 재무제표에 미치는 영향",
+        "민주당의 스페이스X 정부 지원 축소 압박 등 정치 변수"
+      ],
+      "sourceUrl": "https://t.me/FastStockNewsUSA/24697",
+      "originalText": "[급등일보(FastStockNewsUSA) 텔레그램 2026-11-22 21:56 KST]  https://t.me/FastStockNewsUSA/24697\n\n>>머스크의 GPU 구매 자금 조달 지원한 골드만삭스, ‘묘수’ 선보여\n\n•골드만삭스가 Apollo Global Management와 손잡고 머스크가 이끄는 SpaceX의 약 320억달러 규모 채권 발행을 지원해 가격을 결정함. 회사채와 ABS의 성격을 함께 가진 이번 채권은 골드만삭스가 1년 넘게 준비한 결과로, 기업의 재무 부담을 키우지 않으면서 고가의 AI 칩 비용을 조달할 수 있는 방안을 마련하려는 시도\n\n>为马斯克融资买GPU，高盛“秀操作” https://wallstreetcn.com/articles/3786456#from=ios"
+    },
+    {
+      "id": "2026-11-23-kiwoom-us-daily-nov20-close",
+      "publishedAt": "2026-11-23",
+      "category": "미국 증시",
+      "title": "키움 US Daily(11/20 종가): 반도체 -12.46%·모멘텀 -4.98%…통신 +1.55%·식료품 +0.89% 방어주만 상승",
+      "summary": "키움증권 미국전략/주식 김승혁 애널리스트의 11월 23일 US Daily(11월 20일 종가 기준)다.\n\n지수는 S&P500 6,910.39(-3.70%), 나스닥 종합 22,617.73(-5.28%), 다우 48,147.33(-1.93%), 러셀2000 2,581.79(-2.76%), 필라델피아 반도체 8,408.59(-10.73%)로 마감했다. 업종별로는 통신 +1.55%, 가정용품 +0.90%, 식료품 +0.89%, 음식료·담배 +0.41%, 상업·전문서비스 +0.20%, 보험 +0.15%, 헬스케어 +0.07%만 플러스였고, 반도체·장비 -12.46%, 자동차·부품 -7.12%, 자본재 -3.75%, 하드웨어 -3.73%, 엔터/미디어 -3.60%, 소프트웨어 -3.40%, 유통 -3.07%, 은행 -2.93%로 밀렸다.\n\n종목별로는 GPN +9.95%, GIS +3.65%, MKC +3.43%가 상승 상위, SNDK -16.05%, BE -15.30%, NVDA -14.01%가 하락 하위였다. 팩터는 모멘텀 -4.98%, 성장 -5.50%, 하이베타 -7.11%, 퀄리티 -3.21%인 반면 로우볼 -0.40%, 하이배당 -0.62%, 밸류 -1.71%로 방어·저변동 요인이 상대적으로 버텼다.\n\n같은 자료의 주요 뉴스로는 AI 매도세로 급락 마감(S&P500·다우 조정 진입), 트럼프 대통령의 해외 데이터센터 건설 기업 페널티 부과 방침, 베센트 재무장관의 엔비디아 대중국 칩 판매 관련 답변 요구, 크라우드스트라이크의 지스케일러 인수 협상, 오라클의 오픈AI 인프라 계약 자금 확보 완료 등이 로이터 보도로 전해졌다.",
+      "highlights": [
+        "S&P500 6,910.39(-3.70%)·나스닥 -5.28%·필라델피아 반도체 -10.73%·러셀2000 -2.76%",
+        "업종 상승은 통신 +1.55%·가정용품 +0.90%·식료품 +0.89% 등 방어주에 국한",
+        "업종 하락은 반도체·장비 -12.46%, 자동차·부품 -7.12%, 자본재 -3.75%",
+        "종목: GPN +9.95%·GIS +3.65% vs SNDK -16.05%·BE -15.30%·NVDA -14.01%",
+        "팩터: 모멘텀 -4.98%·성장 -5.50%·하이베타 -7.11% vs 로우볼 -0.40%·하이배당 -0.62%",
+        "주요 뉴스로 '트럼프, 해외 데이터센터 건설 기업 페널티'·'크라우드스트라이크-지스케일러 인수 협상' 등 로이터 보도"
+      ],
+      "relatedStocks": [
+        "SPY",
+        "QQQ",
+        "SMH",
+        "IWM",
+        "NVDA",
+        "SNDK",
+        "GPN",
+        "CRWD",
+        "ZS",
+        "DELL",
+        "HPE"
+      ],
+      "watchPoints": [
+        "23일(월) 개장 후 반도체 낙폭이 진정되는지, 방어주로의 로테이션이 이어지는지",
+        "해외 데이터센터 건설 페널티 등 AI 정책 발표가 실제 규정으로 구체화되는지",
+        "크라우드스트라이크-지스케일러 협상이 보안 소프트웨어 업종 재편으로 이어지는지",
+        "추수감사절 연휴로 짧아진 이번 주 거래일(23~25일) 수급과 25일 PCE·GDP"
+      ],
+      "sourceUrl": "https://t.me/kwusa/61796",
+      "originalText": "[키움증권(텔레그램) 2026-11-23 08:02 KST · US Daily 11/23(11/20 종가 기준)]  https://t.me/kwusa/61796\n\n[키움 미국전략/주식 김승혁]\n🌏US Daily (11/23)\n(11/20 종가기준)\n\n-주요 지수 수익률\nS&P500 6,910.39 / -3.70%\nNASDAQ 종합 22,617.73 / -5.28%\n다우산업 48,147.33 / -1.93%\n러셀2000 2,581.79 / -2.76%\n필라델피아 반도체 8,408.59 / -10.73% \n\n-섹터별 수익률\nHigh 3: 통신 (1.55%), 가정용품 (0.90%), 식료품 (0.89%)\nLow 3: 반도체 및 장비 (-12.46%), 자동차 및 부품 (-7.12%), 자본재 (-3.75%)\n\n-세부 업종별 수익률\n통신 1.55%\n가정용품 0.90%\n식료품 0.89%\n음식료 및 담배 0.41%\n상업 및 전문서비스 0.20%\n보험 0.15%\n헬스케어 0.07%\n제약 -0.30%\n에너지 -0.36%\n유틸리티 -0.76%\n부동산 -1.14%\n내구소비재/의류 -1.19%\n호텔/레저 -1.38%\n금융 -1.73%\n소재 -2.38%\n운송 -2.51%\n은행 -2.93%\n유통 -3.07%\n소프트웨어 -3.40%\n엔터/미디어 -3.60%\n하드웨어 -3.73%\n자본재 -3.75%\n자동차 및 부품 -7.12%\n반도체 및 장비 -12.46%\n\n-종목별 수익률\nHigh 3: GPN (9.95%), GIS (3.65%), MKC (3.43%)\nLow 3: SNDK (-16.05%), BE (-15.30%), NVDA (-14.01%)\n\n-팩터별 수익률\nMomentum -4.98%\nGrowth -5.50%\nQuality -3.21%\nHigh Dividend -0.62%\nLow Votality -0.40% \nEnhanced value -0.71%\nValue -1.71%\nHigh Beta -7.11% \n\n-주요 뉴스\n▶️Wall St ends sharply lower on AI selloff, S&P 500, Dow in correction\nhttps://www.reuters.com/legal/transactional/wall-st-futures-slip-anthropic-debut-fails-reassure-ai-investors-2026-11-20/\n\n▶️US seeks answers on Nvidia's sale of chips to China, Bessent says\nhttps://www.reuters.com/world/china/us-seeks-answers-nvidias-sale-chips-china-bessent-says-2026-11-22/\n\n▶️Trump says US to penalize firms building data centers abroad\nhttps://www.reuters.com/technology/trump-says-us-penalize-firms-building-data-centers-abroad-2026-11-20/\n\n▶️Oracle says OpenAI infrastructure deal is fully funded after final capital raise\nhttps://www.reuters.com/business/oracle-says-openai-infrastructure-deal-is-fully-funded-after-final-capital-raise-2026-11-20/\n\n▶️US Transportation Dept watchdog to audit FAA oversight of Boeing\nhttps://www.reuters.com/business/aerospace-defense/us-transportation-dept-watchdog-audit-faa-oversight-boeing-2026-11-20/\n\n▶️CrowdStrike in talks to acquire Zscaler, sources say\nhttps://www.reuters.com/legal/litigation/crowdstrike-talks-acquire-zscaler-source-says-2026-11-20/\n\n▶️Waymo recalls self-driving cars over closed freeway lanes, manual traffic control\nhttps://www.reuters.com/legal/litigation/waymo-recalls-self-driving-cars-over-closed-freeway-lanes-manual-traffic-control-2026-11-20/\n\n▶️Delta flights faced brief delays at Atlanta airport over automated system issue\nhttps://www.reuters.com/business/aerospace-defense/delta-flights-faced-brief-delays-at-atlanta-airport-over-automated-system-issue-2026-11-22/"
+    },
+    {
+      "id": "2026-11-22-bofa-hartnett-flow-show-risk-off",
+      "publishedAt": "2026-11-22",
+      "category": "투자전략",
+      "title": "BofA 하트넷 \"Fed를 멈추는 가장 빠른 방법은 주식이 YTD 상승분을 다 뱉는 것\"…SPX 6,845 아래면 인상 사이클 단락",
+      "summary": "범고래(텔레그램)와 급등일보(FastStockNewsUSA)가 전한 BofA 마이클 하트넷의 플로우쇼(Flow Show)다. 하트넷은 6주 연속 리스크 축소를 권고해 왔고, 주식 하락이 연준의 손을 강제할 지점에 시장이 빠르게 접근하고 있다고 평가했다. \"연준이 금리 인상을 포기하게 만드는 가장 빠른 방법은 2026년 주식 성과를 모두 반납하는 것\"이라는 진단이다.\n\n올해 성적표는 유가 +44.9%, 달러 +5.7%, 미국 주식 +4.8%, 글로벌 주식 +4.4%, 현금 +3.3%, 하이일드 -1.2%, 투자등급 -3.0%, 국채 -3.9%, 금 -15.1%, 비트코인 -29.5%다. 미국 30년물은 1963~69년 베트남전 이후 가장 긴 6년 연속 마이너스 수익률 경로에 있고, 30년물 금리는 최근 고점에서 고작 25bp 내렸다. 나스닥 -15%, 은행 -16%, 유가 -22% 하락에도 4분기 위험자산에 금리 하락이라는 밸브가 열리지 않는 이유다. 최대 리스크는 여전히 '다음 침체 때 부채가 너무 많아 금리가 떨어지지 않고 오르는 것'으로 꼽았다.\n\n핵심 질문은 \"금리 인상은 언제 끝나나\"다. 연준이 여전히 월가의 절친이라면 크레딧·주식 급락(IG CDX 80bp 초과, S&P500 6,845 하회)이 인상 사이클을 단락시킬 것이고, 중간선거 이후 인플레이션과 정면 승부 중이라면 하드랜딩 리스크가 커진다. 하트넷은 하드랜딩 가능성이 시장에서 너무 낮게 프라이싱돼 있다고 본다. 소프트랜딩이라면 S&P500 7,000 미만은 매수 구간이고 봄에 폭넓은 강세장이 재개될 수 있다는 시각으로, SPW 16배·MID 15배·미국 제외 ACWI 12배는 두렵지 않은 밸류에이션이라고 덧붙였다. 글로벌 주가지수의 순 68%가 과매도 상태라는 데이터도 제시했다.",
+      "highlights": [
+        "하트넷 6주 연속 리스크 축소 권고…\"주식 하락이 연준의 손을 강제할 지점에 근접\"",
+        "YTD 성적: 유가 +44.9%·달러 +5.7%·미국 주식 +4.8% vs 금 -15.1%·비트코인 -29.5%·국채 -3.9%",
+        "미 30년물 6년 연속 마이너스 수익률 경로(1963~69년 이후 최장), 고점 대비 -25bp에 그침",
+        "IG CDX 80bp 초과·S&P500 6,845 하회 시 인상 사이클 단락…하드랜딩은 너무 낮게 프라이싱",
+        "소프트랜딩이면 S&P500 7,000 미만은 매수, SPW 16배·MID 15배·미국 제외 ACWI 12배",
+        "글로벌 주가지수 순 68%가 과매도 상태"
+      ],
+      "relatedStocks": [
+        "SPY",
+        "QQQ",
+        "TLT",
+        "HYG",
+        "LQD",
+        "GLD",
+        "UUP",
+        "IBIT",
+        "XLE"
+      ],
+      "watchPoints": [
+        "25일 10월 PCE·3분기 GDP와 12월 FOMC(12/8~9)에서 연준이 주가 하락을 어떻게 받아들이는지",
+        "IG CDX·하이일드 스프레드가 80bp를 넘어서는지, 크레딧 경색 신호가 나오는지",
+        "S&P500 6,845~7,000 구간에서 지지가 확인되는지",
+        "방어 밸류에이션에 몰린 포지션이 되돌려지는지, 과매도 반등이 추세 전환으로 이어지는지"
+      ],
+      "sourceUrl": "https://t.me/bumgore/55273",
+      "originalText": "[범고래(텔레그램) 2026-11-22 09:05 KST · BofA Flow Show]  https://t.me/bumgore/55273\n\nFrom Johnny Lovedrop to Billy Big Boots\n\nBofA     Flow Show                    하트넷   \n\n\n📊 성적표 (YTD)\n\n유가 +44.9%, 달러 +5.7%, 미국 주식 +4.8%, 글로벌 주식 +4.4%, 현금 +3.3%, HY -1.2%, IG -3.0%, 국채 -3.9%, 금 -15.1%, 비트코인 -29.5%.\n\n\n🗣 시대정신(Zeitgeist)\n\n“Fed를 멈추는 가장 빠른 방법은 주식이 YTD 상승분을 다 뱉어내는 것.”\n“'클리어링 이벤트'라는 말을 한 번만 더 들으면…” (반등 핑계 피로감)\n\n\n💰 가격이 말해주는 것 (The Price Is Right)\n\n미 30년물, 1963-69년 베트남전 이후 최장인 6년 연속 마이너스 수익률 코스 — 30년물 수익률은 최근 고점에서 고작 -25bp. 나스닥 -15%, 은행 -16%, 유가 -22%인데 4분기 리스크 자산에 밸브(금리 하락)가 안 열리는 이유. 최대 리스크는 여전히 — 다음 침체 때 부채가 너무 많아 금리가 떨어지지 않고 오르는 것.\n\n\n📼 Tale of the Tape\n\n핵심 질문은 \"금리 인상은 언제 끝나나?\" — Fed가 여전히 월가의 절친이라면 크레딧·주식 급락(IG CDX >80bp, SPX <6845)이 인상 사이클을 단락(short-circuit)시킬 것. \n\n그러나 중간선거 이후 Fed가 인플레와 정면 승부 중이라면 하드랜딩 리스크 증가. 3/18 FOMC, 4/28 어닝 전까지 시장은 '피크 금리' 포지셔닝 가능 — 달러 상승('레킹볼')의 정점, 비트코인·금·KOSPI(금리 인상의 1차 희생자들)의 저점이 피크 금리 우려를 알리는 최고의 신호.\n\n\n🔭 큰 그림 (The Biggest Picture)\n\n\"인상은 침체 전에 끝나는가?\" — 소프트랜딩이면 SPX 7천 미만은 매수, 봄에 폭(breadth) 강세장 재개(SPW 16배·MID 15배·미국 제외 ACWI 12배는 무섭지 않은 밸류에이션), 인상→인하 내러티브 전환만 기다렸다가 경기민감 C들(크립토·칩·구리·소비자·콘도) 매수. 그러나 하드랜딩 가능성이 너무 낮게 프라이싱돼 있다는 판단 — GDP/EPS 컷이 오고, AI 캐펙스/K자형 부(富)의 '붐 롭(boom lop)'이 '둠 루프(doom loop)'로 뒤집히면 주식 배분 축소 — \"자기가 뿌린 것만 거둘 수 있다\"… 모두가 저변동성/방어 밸류에 숨어 있는 상황.\n\n추가 데이터: 글로벌 주가지수의 순 68%가 과매도 상태.\n\n---\n\n[급등일보(FastStockNewsUSA) 텔레그램 2026-11-22 16:21 KST · BofA 하트넷]  https://t.me/FastStockNewsUSA/24672\n\nBofA Michael Hartnett\n: 연준이 금리인상을 포기하는 가장 빠른 방법은 2026년 주식 성과 모두 반납\n\n=========================\n\n~ Michael Hartnett has spent six consecutive weeks warning investors to reduce risk, and the market is rapidly approaching the point where falling equities could force the Fed’s hand\n\n\nhttps://thedarksideoftheboom.substack.com/p/bofas-michael-hartnett-the-surest?utm_campaign=post&utm_medium=web"
+    },
     {
       "id": "2026-11-22-oseon-week-ahead-schedule-1123",
       "publishedAt": "2026-11-22",
