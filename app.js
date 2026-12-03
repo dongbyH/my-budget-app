@@ -29,8 +29,41 @@ function appConfirm(message){return appMessage(message,{kind:'confirm'})}
 function appPrompt(message,value=''){return appMessage(message,{kind:'prompt',value})}
 function ym(d){return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')};function iso(d){return ym(d)+'-'+String(d.getDate()).padStart(2,'0')};function fromISO(s){return new Date(Number(s.slice(0,4)),Number(s.slice(5,7))-1,Number(s.slice(8,10)))}function first(m){return fromISO(m+'-01')};function plusM(m,k){let d=first(m);d.setMonth(d.getMonth()+k);return ym(d)};function diff(a,b){let a0=Date.UTC(a.getFullYear(),a.getMonth(),a.getDate()),b0=Date.UTC(b.getFullYear(),b.getMonth(),b.getDate());return Math.round((b0-a0)/86400000)};function daysOf(m){let d=first(m);return new Date(d.getFullYear(),d.getMonth()+1,0).getDate()};function id(){return globalThis.crypto?.randomUUID?.()||'id_'+Date.now()+'_'+Math.random().toString(36).slice(2)}
 function persist(){try{localStorage.setItem(KEY,JSON.stringify(db))}catch(e){appAlert('저장 공간이 부족하거나 브라우저 저장이 차단됐습니다. 백업 후 저장 상태를 확인하세요.');return false}render();return true}
-function mData(m){return db.months[m]||{income:0,fixed:db.fixedTemplates.map(x=>({...x}))}}
-function ensure(m){if(!db.months[m]){let prev=plusM(m,-1);let source=db.months[prev]?.fixed||db.fixedTemplates;db.months[m]={income:db.months[prev]?.income||0,fixed:source.map(x=>({...x}))}}return db.months[m]}
+// Legacy releases could save the untouched starter rows alongside monthly income.
+// Resolve income and fixed costs independently so those rows do not mask prior costs.
+function isStarterFixedRows(rows) {
+  const defaults = initial().fixedTemplates;
+  return Array.isArray(rows) && rows.length === defaults.length
+    && rows.every((row, index) => row.id === defaults[index].id
+      && row.name === defaults[index].name && amt(row.amount) === 0);
+}
+
+function hasFixedBudgetOverride(budget) {
+  if (!budget) return false;
+  if (typeof budget.fixedBudgetOverride === 'boolean') return budget.fixedBudgetOverride;
+  return Array.isArray(budget.fixed) && !isStarterFixedRows(budget.fixed);
+}
+
+function mData(m) {
+  const months = Object.keys(db.months)
+    .filter(key => /^\d{4}-\d{2}$/.test(key) && key <= m).sort().reverse();
+  const saved = db.months[m];
+  const incomeSource = saved || db.months[months[0]];
+  const fixedMonth = months.find(key => hasFixedBudgetOverride(db.months[key]));
+  const fixed = fixedMonth ? db.months[fixedMonth].fixed : db.fixedTemplates;
+  return {
+    ...saved,
+    income: incomeSource?.income ?? 0,
+    fixed: fixed.map(item => ({...item}))
+  };
+}
+
+function sameFixedBudget(a, b) {
+  return a.length === b.length && a.every((item, index) =>
+    item.id === b[index].id && item.name.trim() === b[index].name.trim()
+      && amt(item.amount) === amt(b[index].amount));
+}
+
 function period(m){let d=first(m),y=d.getFullYear(),mo=d.getMonth(),p=Math.max(1,Math.min(31,Math.round(num(db.settings.payday)||25)));if(db.settings.mode!=='payday')return [new Date(y,mo,1),new Date(y,mo+1,0)];let current=new Date(y,mo,Math.min(p,daysOf(m))),nextM=plusM(m,1),next=new Date(y,mo+1,Math.min(p,daysOf(nextM)));return[current,new Date(next.getFullYear(),next.getMonth(),next.getDate()-1)]}
 // A payday budget is named for the month in which its period starts.
 // On dates before this month's payday, today's active period began last month.
@@ -282,6 +315,7 @@ function budget(){
  <div><button type="button" class="outline mini" data-move="home">‹ 홈</button></div>
  <section class="budget-heading"><div><h2>예산 관리</h2><p class="muted">수입과 지출을 한눈에 관리하세요.</p></div><img class="budget-pig" src="./pig-hero.png" alt=""></section>
  <section class="budget-snapshot" aria-label="이번 기간 예산 요약"><div class="budget-snapshot-top"><span class="budget-snapshot-label">이번 기간 생활비 예산</span><strong class="budget-snapshot-amount">${won(avail)}</strong></div><div class="budget-snapshot-bottom"><span>${paceLabel}</span><b class="${pace<0?'red':'green'}">${c.elapsed === 0 ? '—' : pace < 0 ? won(-pace) + ' 초과' : pace > 0 ? won(pace) + ' 여유' : '0원'}</b></div></section>
+ <p class="muted budget-inheritance-note">고정지출은 전달 금액을 이어받아요. 이 기간의 고정지출을 수정하면 해당 기간부터 적용돼요.</p>
  <div class="budget-controls">${budgetEdit?`<button class="primary" id="saveBudget">${uiIcon('check')} 수정완료</button><button class="outline" id="addFixedTop">${uiIcon('plus')} 항목 추가</button><button class="outline" id="cancelBudget">취소</button>`:`<button class="outline" id="editBudget">${uiIcon('pencil')} 수정</button>`}</div>
  <section class="toss-card income-box"><div class="income-row"><span class="ui-glyph blue">${uiIcon('wallet')}</span><div class="income-main"><span>기본 월수입</span>${budgetEdit?`<input type="number" id="income" min="0" value="${amt(current.income)}">`:`<strong>${won(current.income)}</strong>`}</div></div><div class="income-secondary"><span>추가 수입</span><b class="blue-text">+${won(c.extra)}</b></div>${budgetEdit?`<button class="text-link" data-add="income">+ 추가 수입 등록</button>`:''}</section>
  <section class="toss-card accordion-box"><button class="fold-head" id="toggleFixed" aria-expanded="${budgetOpen.fixed}"><span class="ui-glyph blue">${uiIcon('calendar')}</span><span class="fold-title"><b>고정지출</b><small>${current.fixed.length+c.installments.length}개 항목 · ${won(fixedTotal)}</small></span><span class="fold-arrow ${budgetOpen.fixed?'up':''}">${uiIcon('chevron')}</span></button>${budgetOpen.fixed?`<div class="fold-body">${fixedRows}${automaticFixedRows}${!current.fixed.length&&!c.installments.length?'<p class="muted">등록된 고정지출이 없습니다.</p>':''}${budgetEdit?`<button class="soft-add" id="addFixed">+ 항목 추가</button>`:''}</div>`:''}</section>
@@ -315,8 +349,20 @@ function wireBudget(){
  const save=$('saveBudget');save.onclick=()=>{
    const valid=budgetDraft.fixed.every(x=>x.name.trim()&&amt(x.amount)>=0);
    if(!valid)return appAlert('고정지출의 항목명과 금액을 확인해 주세요.');
-   const data=ensure(month);data.income=amt(budgetDraft.income);data.fixed=budgetDraft.fixed.map(x=>({...x,name:x.name.trim(),amount:amt(x.amount)}));
-   closeBudgetEdit();persist();
+   const previous = db.months[month];
+   const current = mData(month);
+   const fixedChanged = !sameFixedBudget(budgetDraft.fixed, current.fixed);
+   db.months[month] = {
+     ...current,
+     fixedBudgetOverride: hasFixedBudgetOverride(previous) || fixedChanged,
+     income: amt(budgetDraft.income),
+     fixed: budgetDraft.fixed.map(item => ({...item, name: item.name.trim(), amount: amt(item.amount)}))
+   };
+   closeBudgetEdit();
+   if (!persist()) {
+     if (previous) db.months[month] = previous;
+     else delete db.months[month];
+   }
  };
  $('cancelBudget').onclick=()=>{closeBudgetEdit();render()};
  document.querySelectorAll('[data-fname]').forEach(x=>x.oninput=e=>{let item=budgetDraft.fixed.find(z=>String(z.id)===x.dataset.fname);if(item)item.name=e.target.value});
