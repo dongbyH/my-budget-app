@@ -23,7 +23,7 @@ function normalizeNews(value,{requireFeatured=true}={}){
   return {id,title,summary,category:item.category?newsText(item.category,40):'주식',publishedAt,highlights:newsList(item.highlights),relatedStocks:newsList(item.relatedStocks),watchPoints:newsList(item.watchPoints),sourceUrl:newsURL(item.sourceUrl),originalText:newsOriginal(item.originalText),isExample:item.isExample===true};
  });
  let featuredIds=value.featuredIds===undefined?(items.length?[items[0].id]:[]):value.featuredIds;
- if(!Array.isArray(featuredIds)||featuredIds.length>3||featuredIds.some(x=>typeof x!=='string'||!used.has(x))||new Set(featuredIds).size!==featuredIds.length)throw Error('메인 뉴스는 등록된 뉴스 중 서로 다른 1~3개를 선택해 주세요.');
+ if(!Array.isArray(featuredIds)||featuredIds.length>4||featuredIds.some(x=>typeof x!=='string'||!used.has(x))||new Set(featuredIds).size!==featuredIds.length)throw Error('메인 뉴스는 등록된 뉴스 중 서로 다른 1~4개를 선택해 주세요.');
  if(requireFeatured&&items.length&&!featuredIds.length)throw Error('메인 뉴스를 최소 1개 선택해 주세요.');
  return {schemaVersion:1,updatedAt,featuredIds:[...featuredIds],items};
 }
